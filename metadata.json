@@ -1,0 +1,6 @@
+{
+  "name": "SwiftErrand",
+  "description": "Secure Wallet, Escrow-backed Runner Job Board and Real-Time Errand Delivery Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
